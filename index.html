@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IMPACT – UCI</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav id="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#home">
+      <span class="logo-text">IMPACT</span>
+      <span class="logo-sub">UCI</span>
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#problem" class="nav-link">The Problem</a></li>
+      <li><a href="#about" class="nav-link">About Us</a></li>
+      <li><a href="#programs" class="nav-link">Programs</a></li>
+      <li><a href="#serve" class="nav-link">Who We Serve</a></li>
+      <li><a href="#involve" class="nav-link">Get Involved</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section id="home" class="hero">
+  <div class="hero-bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge editable" contenteditable="false">University of California, Irvine · Student Organization</div>
+    <h1 class="hero-title">
+      <span class="editable" contenteditable="false">Injury Mitigation,</span><br>
+      <span class="editable" contenteditable="false">Prevention, Advocacy,</span><br>
+      <span class="hero-accent editable" contenteditable="false">Community &amp; Treatment</span>
+    </h1>
+    <p class="hero-tagline editable" contenteditable="false">
+      Preventing injuries. Reducing debt. Building advocates.<br>
+      <strong>One community at a time.</strong>
+    </p>
+    <div class="hero-buttons">
+      <a href="#involve" class="btn btn-primary">Get Involved</a>
+      <a href="#about" class="btn btn-outline">Learn More</a>
+    </div>
+    <div class="hero-advisor">
+      <span class="advisor-label">Faculty Advisor</span>
+      <span class="advisor-name editable" contenteditable="false">Dr. Charles Vega · UCI Health</span>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat-card">
+      <div class="stat-num editable" contenteditable="false">29M</div>
+      <div class="stat-label editable" contenteditable="false">ER visits per year from preventable injuries</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num editable" contenteditable="false">100M</div>
+      <div class="stat-label editable" contenteditable="false">Americans carry medical debt they can't pay off</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-num editable" contenteditable="false">24%</div>
+      <div class="stat-label editable" contenteditable="false">Higher debt-in-collections risk after one trauma hospitalization</div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== THE PROBLEM ========== -->
+<section id="problem" class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Why We Exist</span>
+      <h2 class="section-title editable" contenteditable="false">The Problem</h2>
+      <p class="section-subtitle editable" contenteditable="false">An injury doesn't end when the bleeding stops.</p>
+    </div>
+
+    <div class="problem-intro editable" contenteditable="false">
+      Nearly <strong>29 million Americans</strong> go to the emergency department every year due to preventable injuries. Falls, overexertion, and car crashes are among the most common causes. But the crisis doesn't stop there — ER trips are the <strong>#1 source of medical debt</strong> in the country.
+    </div>
+
+    <div class="problem-grid">
+      <div class="problem-card">
+        <div class="problem-icon">🏥</div>
+        <div class="problem-stat editable" contenteditable="false">29 Million</div>
+        <div class="problem-desc editable" contenteditable="false">Americans visit the ER each year for preventable injuries — falls, overexertion, and crashes top the list.</div>
+        <div class="problem-source editable" contenteditable="false">Source: HCUP/AHRQ Statistical Brief #266 (2017)</div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">💸</div>
+        <div class="problem-stat editable" contenteditable="false">$195B+</div>
+        <div class="problem-desc editable" contenteditable="false">Total medical debt in the U.S. ER visits are the leading cause of medical debt in the country.</div>
+        <div class="problem-source editable" contenteditable="false">Source: LendingTree / KFF Health News (2023)</div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">📊</div>
+        <div class="problem-stat editable" contenteditable="false">100 Million</div>
+        <div class="problem-desc editable" contenteditable="false">Americans carry health care bills they cannot pay off — with or without insurance.</div>
+        <div class="problem-source editable" contenteditable="false">Source: KFF Health News / NPR (2023)</div>
+      </div>
+      <div class="problem-card">
+        <div class="problem-icon">⚠️</div>
+        <div class="problem-stat editable" contenteditable="false">+24%</div>
+        <div class="problem-desc editable" contenteditable="false">A single trauma hospitalization raises a patient's debt-in-collections risk by 24%, even with insurance.</div>
+        <div class="problem-source editable" contenteditable="false">Source: Health Affairs, 2026</div>
+      </div>
+    </div>
+
+    <div class="problem-callout">
+      <p class="editable" contenteditable="false">
+        For the uninsured, it's far worse. With so many issues rooted in preventable injuries and the medical debt they generate, <strong>IMPACT exists to become advocates for reducing preventable injuries</strong> and their devastating financial consequences.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section id="about" class="section section-dark">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Who We Are</span>
+      <h2 class="section-title editable" contenteditable="false">About IMPACT</h2>
+      <p class="section-subtitle editable" contenteditable="false">A student-run organization at UCI focused on the intersection of preventable injury and healthcare equity.</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="editable" contenteditable="false">
+          IMPACT is a student-run club at the University of California, Irvine. We focus on the connection between preventable injuries and the medical debt they create — and we work to do something about it.
+        </p>
+        <p class="editable" contenteditable="false">
+          We operate at the intersection of injury prevention, community outreach, student-led research, and healthcare advocacy. We recognize that a preventable injury is not only a medical event — it's a financial one, and that weight falls hardest on people who can least afford it.
+        </p>
+        <p class="editable" contenteditable="false">
+          Our work targets communities in Orange County most exposed to both preventable injuries and medical debt, while also building the next generation of healthcare advocates from UCI's student body.
+        </p>
+        <div class="advisor-block">
+          <div class="advisor-avatar">DR</div>
+          <div>
+            <div class="advisor-title editable" contenteditable="false">Faculty Advisor</div>
+            <div class="advisor-fullname editable" contenteditable="false">Dr. Charles Vega</div>
+            <div class="advisor-affil editable" contenteditable="false">UCI Health · Family Medicine</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-pillars">
+        <h3 class="pillars-heading editable" contenteditable="false">Our Four Pillars</h3>
+        <div class="pillar">
+          <div class="pillar-letter">P</div>
+          <div>
+            <div class="pillar-name editable" contenteditable="false">Prevention</div>
+            <div class="pillar-desc editable" contenteditable="false">Education-first approach to stopping injuries before they happen</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-letter">M</div>
+          <div>
+            <div class="pillar-name editable" contenteditable="false">Mitigation</div>
+            <div class="pillar-desc editable" contenteditable="false">Practical emergency response training for when injuries occur</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-letter">A</div>
+          <div>
+            <div class="pillar-name editable" contenteditable="false">Advocacy</div>
+            <div class="pillar-desc editable" contenteditable="false">Programming on medical debt and health equity for OC's most vulnerable</div>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-letter">R</div>
+          <div>
+            <div class="pillar-name editable" contenteditable="false">Research</div>
+            <div class="pillar-desc editable" contenteditable="false">Student-led investigations into injury patterns and systemic gaps</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PROGRAMS ========== -->
+<section id="programs" class="section section-light">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-title editable" contenteditable="false">Our Programs</h2>
+      <p class="section-subtitle editable" contenteditable="false">Four program areas. One mission.</p>
+    </div>
+
+    <div class="programs-tabs">
+      <button class="tab-btn active" data-tab="outreach">Community Outreach</button>
+      <button class="tab-btn" data-tab="research">Student Research</button>
+      <button class="tab-btn" data-tab="workshops">Clinical Workshops</button>
+      <button class="tab-btn" data-tab="partnerships">Partnerships</button>
+    </div>
+
+    <!-- OUTREACH -->
+    <div class="tab-panel active" id="tab-outreach">
+      <div class="program-layout">
+        <div class="program-info">
+          <h3 class="program-title editable" contenteditable="false">Community-Based Outreach for the Injury Prone</h3>
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">We aim to:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Establish long-term partnerships with local clinics and community health organizations to create sustainable outreach pipelines</li>
+                <li class="editable" contenteditable="false">Bridge the gap between university resources and underserved communities through consistent, culturally informed care</li>
+                <li class="editable" contenteditable="false">Create a replicable outreach model that can expand to additional communities over time</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">How we'll do it:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Train volunteers in basic injury assessment and community health navigation</li>
+                <li class="editable" contenteditable="false">Partner directly with medical institutions to place volunteers where need is greatest</li>
+                <li class="editable" contenteditable="false">Collect feedback from communities served to continuously improve our impact</li>
+              </ul>
+            </div>
+          </div>
+          <div class="progress-card">
+            <h4 class="editable" contenteditable="false">What we've done so far</h4>
+            <ul>
+              <li class="editable" contenteditable="false">Establishing a relationship with a senior center through Dr. Meera Shukla</li>
+              <li class="editable" contenteditable="false">Developing ideas for tech literacy lessons — from cell phone use to navigating health institution websites</li>
+              <li class="editable" contenteditable="false">Exploring student remote case manager roles to relay details from doctors to nursing homes for patients with dementia</li>
+              <li class="editable" contenteditable="false">Connecting senior homes with audiologists</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- RESEARCH -->
+    <div class="tab-panel" id="tab-research">
+      <div class="program-layout">
+        <div class="program-info">
+          <h3 class="program-title editable" contenteditable="false">Student Lead Research</h3>
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">We aim to:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Increase student advocacy by having students participate in running research throughout the year</li>
+                <li class="editable" contenteditable="false">Investigate injury-prone communities and find ways to reduce preventable injuries</li>
+                <li class="editable" contenteditable="false">Participate in research symposiums like the Undergraduate Research Opportunities Program (UROP) to increase awareness</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">How we will do it:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Implementing Research Chairs focused on conducting our research throughout the year</li>
+                <li class="editable" contenteditable="false">Each project will be assigned to a committee — a collective group of students who will focus on said research</li>
+                <li class="editable" contenteditable="false">Initial research will be a meta-analysis &amp; student data collection</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- WORKSHOPS -->
+    <div class="tab-panel" id="tab-workshops">
+      <div class="program-layout">
+        <div class="program-info">
+          <h3 class="program-title editable" contenteditable="false">Clinical / Learning Workshops</h3>
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">We aim to:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Mentor students to prepare them for healthcare through refining patient interactions, collaboration, and communication skills</li>
+                <li class="editable" contenteditable="false">Educate and prepare students on the steps towards medical school</li>
+                <li class="editable" contenteditable="false">Create opportunities for students to serve the general population</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">How we'll do it:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Train students on geriatrics support (e.g. technology literacy, health awareness)</li>
+                <li class="editable" contenteditable="false">Provide health education by presenting at high schools and middle schools to increase awareness about preventative medicine</li>
+                <li class="editable" contenteditable="false">Pre-med Workshops: resume building, MCAT prep, finding research, and more</li>
+              </ul>
+            </div>
+          </div>
+          <div class="workshops-grid">
+            <div class="workshop-item">
+              <div class="workshop-icon">🧠</div>
+              <div class="workshop-name editable" contenteditable="false">Concussion &amp; Spinal Response</div>
+              <div class="workshop-detail editable" contenteditable="false">Helmet protocol, Kendrick extrication device, circulation/motor/sensory assessment</div>
+            </div>
+            <div class="workshop-item">
+              <div class="workshop-icon">🦴</div>
+              <div class="workshop-name editable" contenteditable="false">Fractures &amp; Soft Tissue Injury</div>
+              <div class="workshop-detail editable" contenteditable="false">Splinting basics, when to move vs. stabilize, first-responder decision flow</div>
+            </div>
+            <div class="workshop-item">
+              <div class="workshop-icon">❤️</div>
+              <div class="workshop-name editable" contenteditable="false">Stroke &amp; Environmental Emergencies</div>
+              <div class="workshop-detail editable" contenteditable="false">FAST protocol, Glasgow Coma Scale intro, heat-related illness response</div>
+            </div>
+            <div class="workshop-item">
+              <div class="workshop-icon">💰</div>
+              <div class="workshop-name editable" contenteditable="false">Medical Debt &amp; Mental Health</div>
+              <div class="workshop-detail editable" contenteditable="false">Navigating financial assistance, connecting injury to long-term mental health impact</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PARTNERSHIPS -->
+    <div class="tab-panel" id="tab-partnerships">
+      <div class="program-layout">
+        <div class="program-info">
+          <h3 class="program-title editable" contenteditable="false">Partnerships</h3>
+          <p class="editable" contenteditable="false">
+            We believe that sustainable impact requires collaboration. IMPACT actively seeks partnerships with healthcare institutions, community organizations, and academic departments to amplify our reach and deepen our effectiveness.
+          </p>
+          <div class="two-col-cards">
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">Current Partners</h4>
+              <ul>
+                <li class="editable" contenteditable="false">UCI Health — Faculty Advisor Dr. Charles Vega (Family Medicine)</li>
+                <li class="editable" contenteditable="false">Senior center outreach (via Dr. Meera Shukla, in development)</li>
+              </ul>
+            </div>
+            <div class="info-card">
+              <h4 class="editable" contenteditable="false">We're looking for:</h4>
+              <ul>
+                <li class="editable" contenteditable="false">Local clinics and community health organizations in Orange County</li>
+                <li class="editable" contenteditable="false">Medical institutions willing to place student volunteers</li>
+                <li class="editable" contenteditable="false">K-12 schools for health education presentations</li>
+                <li class="editable" contenteditable="false">Audiologists, geriatric specialists, and public health professionals</li>
+              </ul>
+            </div>
+          </div>
+          <div class="partner-cta editable" contenteditable="false">
+            Interested in partnering with IMPACT? Reach out to us at <strong>impact.uci@gmail.com</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== WHO WE SERVE ========== -->
+<section id="serve" class="section section-mid">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">Who We Serve</span>
+      <h2 class="section-title editable" contenteditable="false">Orange County's Most Exposed Communities</h2>
+      <p class="section-subtitle editable" contenteditable="false">Preventable injuries and medical debt don't hit everyone equally. IMPACT focuses where the gap between risk and resources is widest.</p>
+    </div>
+    <div class="serve-grid">
+      <div class="serve-card">
+        <div class="serve-icon">🏠</div>
+        <div class="serve-name editable" contenteditable="false">Low-Income Households</div>
+        <div class="serve-desc editable" contenteditable="false">Families who face the highest barriers to preventive care and the least financial cushion when injuries occur.</div>
+      </div>
+      <div class="serve-card">
+        <div class="serve-icon">🌎</div>
+        <div class="serve-name editable" contenteditable="false">Undocumented Individuals</div>
+        <div class="serve-desc editable" contenteditable="false">Community members who often avoid care due to cost or fear, making prevention education especially critical.</div>
+      </div>
+      <div class="serve-card">
+        <div class="serve-icon">🚫</div>
+        <div class="serve-name editable" contenteditable="false">Uninsured Adults</div>
+        <div class="serve-desc editable" contenteditable="false">Adults without insurance for whom a single ER visit can trigger years of financial hardship.</div>
+      </div>
+      <div class="serve-card">
+        <div class="serve-icon">👴</div>
+        <div class="serve-name editable" contenteditable="false">Elderly Populations</div>
+        <div class="serve-desc editable" contenteditable="false">Seniors at elevated risk for falls and injury who benefit most from prevention, tech literacy, and care navigation support.</div>
+      </div>
+    </div>
+    <p class="serve-note editable" contenteditable="false">All UCI community members are welcome. Priority programming reaches the populations above.</p>
+  </div>
+</section>
+
+<!-- ========== GET INVOLVED ========== -->
+<section id="involve" class="section section-dark">
+  <div class="container">
+    <div class="section-header light">
+      <span class="section-tag">Join Us</span>
+      <h2 class="section-title editable" contenteditable="false">Get Involved</h2>
+      <p class="section-subtitle editable" contenteditable="false">We're building IMPACT from the ground up. Whether you want to run workshops, lead research, or handle outreach — there's a place for you.</p>
+    </div>
+
+    <div class="roles-grid">
+      <div class="role-card">
+        <div class="role-icon">🏙️</div>
+        <div class="role-name editable" contenteditable="false">Outreach &amp; Events</div>
+        <div class="role-desc editable" contenteditable="false">Plan and run community events, coordinate volunteers, and build our presence in Orange County.</div>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">🔬</div>
+        <div class="role-name editable" contenteditable="false">Research Committee</div>
+        <div class="role-desc editable" contenteditable="false">Conduct meta-analyses on injury patterns and healthcare costs, and present findings at symposiums like UROP.</div>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">📱</div>
+        <div class="role-name editable" contenteditable="false">Social Media</div>
+        <div class="role-desc editable" contenteditable="false">Grow our presence and spread awareness about preventable injury and health equity.</div>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">📋</div>
+        <div class="role-name editable" contenteditable="false">Secretary &amp; Admin</div>
+        <div class="role-desc editable" contenteditable="false">Keep the club organized, maintain records, and ensure compliance with UCI requirements.</div>
+      </div>
+    </div>
+
+    <div class="involve-cta">
+      <h3 class="editable" contenteditable="false">Ready to make an impact?</h3>
+      <p class="editable" contenteditable="false">Fill out our interest form and we'll be in touch.</p>
+      <a href="mailto:impact.uci@gmail.com" class="btn btn-primary">Contact Us</a>
+    </div>
+
+    <div class="social-links">
+      <span class="editable" contenteditable="false">@impact.uci</span>
+      <span class="social-dot">·</span>
+      <span class="editable" contenteditable="false">linktr.ee/impact.uci</span>
+      <span class="social-dot">·</span>
+      <span class="editable" contenteditable="false">University of California, Irvine</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo editable" contenteditable="false">IMPACT · UCI</div>
+    <div class="footer-tagline editable" contenteditable="false">Preventing injuries. Reducing debt. Building advocates.</div>
+    <div class="footer-copy editable" contenteditable="false">© 2026 IMPACT — University of California, Irvine. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- ========== EDIT MODE UI ========== -->
+<div id="edit-toolbar" class="edit-toolbar hidden">
+  <span class="edit-toolbar-label">✏️ Edit Mode Active</span>
+  <button id="save-btn" class="btn-edit btn-save">Save Changes</button>
+  <button id="discard-btn" class="btn-edit btn-discard">Discard</button>
+</div>
+
+<button id="edit-toggle" class="edit-fab" title="Toggle Edit Mode">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/>
+    <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/>
+  </svg>
+</button>
+
+<!-- ========== AUTH MODAL ========== -->
+<div id="auth-modal" class="modal-overlay hidden">
+  <div class="modal">
+    <h3>Editor Access</h3>
+    <p>Enter the editor password to enable editing.</p>
+    <input type="password" id="auth-input" placeholder="Password" class="modal-input" />
+    <div class="modal-error hidden" id="auth-error">Incorrect password. Try again.</div>
+    <div class="modal-buttons">
+      <button id="auth-cancel" class="btn-edit btn-discard">Cancel</button>
+      <button id="auth-confirm" class="btn-edit btn-save">Unlock</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
